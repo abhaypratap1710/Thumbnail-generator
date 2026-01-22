@@ -44,7 +44,7 @@ export default function Navbar() {
         {/* Desktop Button */}
         <button className="hidden md:block px-6 py-2.5 rounded-full
         bg-pink-600 hover:bg-pink-700 active:scale-95 transition text-sm text-white font-medium">
-          Start free trial
+          Get Started
         </button>
 
         {/* Mobile Menu Toggle Button */}
