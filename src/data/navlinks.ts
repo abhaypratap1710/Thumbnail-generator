@@ -13,5 +13,8 @@ export const navlinks: INavLink[] = [
     { name: "My Generation", path: "/my-generation" },
     { name: "My Contact", path: "/#pricing" },
     
+    
+    
+    
   ];
   

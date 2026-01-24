@@ -42,10 +42,15 @@ export default function Navbar() {
         </div>
 
         {/* Desktop Button */}
-        <button className="hidden md:block px-6 py-2.5 rounded-full
-        bg-pink-600 hover:bg-pink-700 active:scale-95 transition text-sm text-white font-medium">
+        <Link
+          to="/login"
+          className="hidden md:block px-6 py-2.5 rounded-full
+          bg-pink-600 hover:bg-pink-700 active:scale-95 transition
+          text-sm text-white font-medium"
+        >
           Get Started
-        </button>
+        </Link>
+
 
         {/* Mobile Menu Toggle Button */}
         <button
